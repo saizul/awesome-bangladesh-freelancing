@@ -46,6 +46,7 @@ Neutral notes only. Fees, limits, supported countries, and rules change; confirm
 - Direct marketplace withdrawal - Many marketplaces offer withdrawal by bank transfer or partner services. Check the "withdraw" section of your marketplace account for the options offered to your country.
 - [Dutch-Bangla Bank](https://www.dutchbanglabank.com/), [BRAC Bank](https://www.bracbank.com/), [City Bank](https://www.city-bank.com/) - Examples of Bangladeshi banks that provide foreign-currency and remittance services. Listing is informational, not a recommendation; contact your bank for freelancer-specific accounts and documents.
 - Invoicing tools: [Wave](https://www.waveapps.com/), [FreshBooks](https://www.freshbooks.com/), [Invoice Generator](https://invoice-generator.com/) - For direct clients, to produce professional invoices.
+- [Receipt Edit](https://receiptedit.com/invoice-generator) - Free no-signup invoice and receipt generator with PDF download, useful for billing direct clients.
 
 ## Learning resources
 
