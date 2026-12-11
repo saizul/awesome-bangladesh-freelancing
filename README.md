@@ -120,6 +120,7 @@ Neutral notes only. Fees, limits, supported countries, and rules change; confirm
 - [DeepL](https://www.deepl.com/) - Machine translation.
 - [Bonsai](https://www.hellobonsai.com/) - Contracts, proposals, and invoicing for freelancers.
 - [DocuSign](https://www.docusign.com/) - Electronic signatures.
+- [Doc Tool Shed](https://doctoolshed.com/invoice/) - Prepare itemized client invoices and export them as Word documents or PDFs without an account.
 
 ## Tax and legal basics
 
