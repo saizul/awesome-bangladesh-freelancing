@@ -118,6 +118,7 @@ Neutral notes only. Fees, limits, supported countries, and rules change; confirm
 - [Loom](https://www.loom.com/) - Screen recording for async updates.
 - [Clockify](https://clockify.me/) and [Toggl](https://toggl.com/) - Time tracking.
 - [DeepL](https://www.deepl.com/) - Machine translation.
+- [FairValid](https://fairvalid.com/) - Check supplied client email addresses or CSV lists before contacting them; account required with limited free monthly credits.
 - [Bonsai](https://www.hellobonsai.com/) - Contracts, proposals, and invoicing for freelancers.
 - [DocuSign](https://www.docusign.com/) - Electronic signatures.
 
